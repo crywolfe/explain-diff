@@ -3,7 +3,7 @@
 All notable changes to the explain-diff plugin. Versions match `plugins/explain-diff/.claude-plugin/plugin.json`
 and the release tags (`v1.5.0`); install a tag with `/plugin marketplace add crywolfe/explain-diff#v1.5.0`.
 
-## 1.5.0 (unreleased)
+## 1.5.0 (2026-11-26)
 
 Security hardening from the November 2026 AI security and governance review.
 
